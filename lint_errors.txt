@@ -1,0 +1,144 @@
+
+> nexux@0.1.0 lint
+> eslint
+
+
+G:\~ Raviiiiii\nexux\src\app\(protected)\dashboard\page.tsx
+   1:10  warning  'createClient' is defined but never used   @typescript-eslint/no-unused-vars
+   2:22  warning  'Plus' is defined but never used           @typescript-eslint/no-unused-vars
+   2:48  warning  'Search' is defined but never used         @typescript-eslint/no-unused-vars
+  20:11  warning  'user' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+G:\~ Raviiiiii\nexux\src\app\(protected)\settings\page.tsx
+  1:10  warning  'createClient' is defined but never used  @typescript-eslint/no-unused-vars
+  2:10  warning  'redirect' is defined but never used      @typescript-eslint/no-unused-vars
+
+G:\~ Raviiiiii\nexux\src\app\[username]\[repo_name]\blob\[...path]\page.tsx
+   1:10  warning  'createClient' is defined but never used              @typescript-eslint/no-unused-vars
+   2:10  warning  'notFound' is defined but never used                  @typescript-eslint/no-unused-vars
+   3:10  warning  'FolderGit2' is defined but never used                @typescript-eslint/no-unused-vars
+   3:33  warning  'Save' is defined but never used                      @typescript-eslint/no-unused-vars
+  41:11  warning  'user' is assigned a value but never used             @typescript-eslint/no-unused-vars
+  73:9   error    'content' is never reassigned. Use 'const' instead    prefer-const
+  74:9   error    'publicUrl' is never reassigned. Use 'const' instead  prefer-const
+
+G:\~ Raviiiiii\nexux\src\app\[username]\page.tsx
+    1:10  warning  'createClient' is defined but never used                         @typescript-eslint/no-unused-vars
+    2:10  warning  'notFound' is defined but never used                             @typescript-eslint/no-unused-vars
+  125:51  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+G:\~ Raviiiiii\nexux\src\app\layout.tsx
+   6:10  warning  'createClient' is defined but never used  @typescript-eslint/no-unused-vars
+  30:8   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+G:\~ Raviiiiii\nexux\src\components\auth\AuthForm.tsx
+   15:11  warning  'supabase' is assigned a value but never used                    @typescript-eslint/no-unused-vars
+   56:23  error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  138:28  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+G:\~ Raviiiiii\nexux\src\components\chat\ChatInterface.tsx
+  12:20  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+  14:46  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+  18:11  warning  'supabase' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+  22:9   error    Error: Cannot access variable before it is declared
+
+`fetchMessages` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+G:\~ Raviiiiii\nexux\src\components\chat\ChatInterface.tsx:22:9
+  20 |
+  21 |     useEffect(() => {
+> 22 |         fetchMessages()
+     |         ^^^^^^^^^^^^^ `fetchMessages` accessed before it is declared
+  23 |
+  24 |         // Subscribe to new messages
+  25 |         /* const channel = supabase
+
+G:\~ Raviiiiii\nexux\src\components\chat\ChatInterface.tsx:39:5
+  37 |     }, [messages])
+  38 |
+> 39 |     const fetchMessages = async () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 40 |         setLoading(true)
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 41 |         /* const { data } = await supabase
+     …
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 58 |             ... */
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 59 |     }
+     | ^^^^^^ `fetchMessages` is declared here
+  60 |
+  61 |     const handleSend = async (e: React.FormEvent) => {
+  62 |         e.preventDefault()  react-hooks/immutability
+  33:8   warning  React Hook useEffect has a missing dependency: 'fetchMessages'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                react-hooks/exhaustive-deps
+
+G:\~ Raviiiiii\nexux\src\components\chat\ConversationsList.tsx
+   8:37  warning  'currentUserId' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+   9:56  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-explicit-any
+  11:11  warning  'supabase' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  14:9   error    Error: Cannot access variable before it is declared
+
+`fetchConversations` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+G:\~ Raviiiiii\nexux\src\components\chat\ConversationsList.tsx:14:9
+  12 |
+  13 |     useEffect(() => {
+> 14 |         fetchConversations()
+     |         ^^^^^^^^^^^^^^^^^^ `fetchConversations` accessed before it is declared
+  15 |     }, [])
+  16 |
+  17 |     const fetchConversations = async () => {
+
+G:\~ Raviiiiii\nexux\src\components\chat\ConversationsList.tsx:17:5
+  15 |     }, [])
+  16 |
+> 17 |     const fetchConversations = async () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 18 |         setLoading(true)
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 19 |
+     …
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 41 |         setLoading(false)
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+> 42 |     }
+     | ^^^^^^ `fetchConversations` is declared here
+  43 |
+  44 |     if (loading) return <div className="flex justify-center p-8"><Loader2 className="animate-spin text-zinc-500" /></div>
+  45 |  react-hooks/immutability
+  49:24  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react/no-unescaped-entities
+
+G:\~ Raviiiiii\nexux\src\components\layout\Navbar.tsx
+  12:11  warning  'supabase' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+G:\~ Raviiiiii\nexux\src\components\layout\SearchUsers.tsx
+  10:44  error    Unexpected any. Specify a different type                                                                     @typescript-eslint/no-explicit-any
+  52:8   warning  React Hook useEffect has a missing dependency: 'supabase'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+G:\~ Raviiiiii\nexux\src\components\profile\SettingsForm.tsx
+   3:28  warning  'useEffect' is defined but never used     @typescript-eslint/no-unused-vars
+   8:68  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  43:23  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  88:23  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+G:\~ Raviiiiii\nexux\src\components\repository\CreateRepoModal.tsx
+  57:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+G:\~ Raviiiiii\nexux\src\components\repository\FileTree.tsx
+    4:62  warning  'FileIcon' is defined but never used      @typescript-eslint/no-unused-vars
+   12:16  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   15:27  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  105:56  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+G:\~ Raviiiiii\nexux\src\components\repository\FileUploader.tsx
+  25:17  error  'totalFiles' is never reassigned. Use 'const' instead  prefer-const
+
+G:\~ Raviiiiii\nexux\src\utils\supabase\middleware.ts
+  33:17  warning  'user' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+G:\~ Raviiiiii\nexux\src\utils\supabase\server.ts
+  20:30  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 46 problems (21 errors, 25 warnings)
+  3 errors and 0 warnings potentially fixable with the `--fix` option.
+
